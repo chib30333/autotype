@@ -1,0 +1,14 @@
+D:\working\autotype\bin\Debug\autotype.exe.config
+D:\working\autotype\bin\Debug\autotype.exe
+D:\working\autotype\bin\Debug\autotype.pdb
+D:\working\autotype\obj\Debug\autotype.csproj.AssemblyReference.cache
+D:\working\autotype\obj\Debug\autotype.Properties.Resources.resources
+D:\working\autotype\obj\Debug\autotype.csproj.GenerateResource.cache
+D:\working\autotype\obj\Debug\autotype.csproj.CoreCompileInputs.cache
+D:\working\autotype\obj\Debug\autotype.exe
+D:\working\autotype\obj\Debug\autotype.pdb
+D:\working\autotype\bin\Debug\WindowsInput.dll
+D:\working\autotype\bin\Debug\WindowsInput.xml
+D:\working\autotype\obj\Debug\AutoTyperWinForms.Form1.resources
+D:\working\autotype\obj\Debug\autotype.csproj.Up2Date
+D:\working\autotype\obj\Debug\autotype.exe.config
